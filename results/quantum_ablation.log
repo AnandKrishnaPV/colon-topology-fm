@@ -1,0 +1,63 @@
+0 VQC (8 qubits, L=3) 0.7162 0.6512
+0 Logistic regression 0.6717 0.6301
+0 MLP 8-8-1 0.7043 0.6359
+0 RBF-SVM 0.7151 0.6504
+0 Gradient boosting (8 PCA) 0.6739 0.6323
+0 Gradient boosting (all topology) 0.7748 0.7011
+0 noise 0.0 0.7428
+0 noise 0.001 0.7428
+0 noise 0.01 0.7435
+0 noise 0.05 0.7461
+1 VQC (8 qubits, L=3) 0.7475 0.6896
+1 Logistic regression 0.7296 0.6683
+1 MLP 8-8-1 0.7427 0.6725
+1 RBF-SVM 0.7346 0.6587
+1 Gradient boosting (8 PCA) 0.7164 0.6489
+1 Gradient boosting (all topology) 0.7799 0.7094
+1 noise 0.0 0.7945
+1 noise 0.001 0.7945
+1 noise 0.01 0.7945
+1 noise 0.05 0.7944
+2 VQC (8 qubits, L=3) 0.768 0.7038
+2 Logistic regression 0.738 0.6765
+2 MLP 8-8-1 0.7365 0.6661
+2 RBF-SVM 0.7314 0.6604
+2 Gradient boosting (8 PCA) 0.7072 0.6348
+2 Gradient boosting (all topology) 0.7795 0.7059
+2 noise 0.0 0.808
+2 noise 0.001 0.8082
+2 noise 0.01 0.8091
+2 noise 0.05 0.8114
+3 VQC (8 qubits, L=3) 0.7122 0.6412
+3 Logistic regression 0.6342 0.5988
+3 MLP 8-8-1 0.6934 0.6417
+3 RBF-SVM 0.6972 0.6481
+3 Gradient boosting (8 PCA) 0.6726 0.617
+3 Gradient boosting (all topology) 0.7711 0.6902
+3 noise 0.0 0.7566
+3 noise 0.001 0.7566
+3 noise 0.01 0.7567
+3 noise 0.05 0.756
+4 VQC (8 qubits, L=3) 0.722 0.6359
+4 Logistic regression 0.74 0.6809
+4 MLP 8-8-1 0.7393 0.6693
+4 RBF-SVM 0.7376 0.6735
+4 Gradient boosting (8 PCA) 0.7113 0.6483
+4 Gradient boosting (all topology) 0.7774 0.7033
+4 noise 0.0 0.7625
+4 noise 0.001 0.7628
+4 noise 0.01 0.7643
+4 noise 0.05 0.77
+                                     auc            bacc        
+                                    mean     std    mean     std
+model                                                           
+Gradient boosting (8 PCA)         0.6963  0.0213  0.6363  0.0132
+Gradient boosting (all topology)  0.7765  0.0036  0.7020  0.0073
+Logistic regression               0.7027  0.0475  0.6509  0.0354
+MLP 8-8-1                         0.7232  0.0227  0.6571  0.0170
+RBF-SVM                           0.7232  0.0169  0.6582  0.0100
+VQC (8 qubits, L=3)               0.7332  0.0238  0.6643  0.0305
+VQC noisy p=0.0                   0.7729  0.0273  0.7003  0.0428
+VQC noisy p=0.001                 0.7730  0.0273  0.6991  0.0431
+VQC noisy p=0.01                  0.7736  0.0273  0.7122  0.0254
+VQC noisy p=0.05                  0.7756  0.0270  0.5662  0.0517

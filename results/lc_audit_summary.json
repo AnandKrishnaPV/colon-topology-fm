@@ -1,0 +1,26 @@
+{
+ "n_images": 10000,
+ "exact_pixel_duplicates": 475,
+ "candidate_pairs": 210084,
+ "null_pairs": 3000,
+ "null_max_inliers": 11,
+ "null_p999": 6.001000000000204,
+ "inlier_threshold": 20,
+ "verified_duplicate_pairs": 70015,
+ "n_groups": 494,
+ "n_groups_per_class": {
+  "0": 243,
+  "1": 251
+ },
+ "singletons": 21,
+ "group_size": {
+  "mean": 20.242914979757085,
+  "median": 20.0,
+  "min": 1,
+  "max": 115
+ },
+ "groups_of_20": 28,
+ "mixed_label_groups": 0,
+ "ari_vs_ref": 0.9147,
+ "ami_vs_ref": 0.9792
+}

@@ -1,0 +1,15 @@
+.venv/
+data/
+features/*.npy
+!features/*_graph.npy
+!features/*_colour.npy
+features/*.pkl
+features/*_part*.jsonl
+features/*_part*.err
+features/*.log
+results/nct_test_probs.npz
+paper/*.docx.tmp
+.DS_Store
+__pycache__/
+paper/style_notes.md
+tok/

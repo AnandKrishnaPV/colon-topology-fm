@@ -1,0 +1,37 @@
+{
+ "device": "aws:rigetti:qpu:cepheus-1-108q (via qBraid)",
+ "tile_index": [
+  6107
+ ],
+ "circuits": 51,
+ "jobs": 4,
+ "circuits_per_job": 13,
+ "shots": 1000,
+ "credits_charged": 290.0,
+ "compiled_cz_gates_job0": 565,
+ "compiled_cz_per_circuit": 43.5,
+ "logical_cnot_per_circuit": 16,
+ "corr_hw_sim": 0.004676443067150757,
+ "mae_hw_sim": 0.2630467127955715,
+ "mean_abs_z_hw": 0.09366666666666669,
+ "mean_abs_z_sim": 0.22528794212420883,
+ "corr_ideal_1000shots": 0.9943073758785195,
+ "mean_abs_z_fully_depolarised_1000shots": 0.02482843137254904,
+ "per_circuit": {
+  "Q": {
+   "corr": -0.06709574424017455
+  },
+  "K": {
+   "corr": 0.003537017027059047
+  },
+  "V": {
+   "corr": 0.057295459172930004
+  }
+ },
+ "job_ids": [
+  "aws:rigetti:qpu:cepheus-1-108q-671e-qjob-6b19167b844ff531c8b9f8c8",
+  "aws:rigetti:qpu:cepheus-1-108q-671e-qjob-6b19167d844ff531c8b9f8cd",
+  "aws:rigetti:qpu:cepheus-1-108q-671e-qjob-6b191680844ff531c8b9f8d2",
+  "aws:rigetti:qpu:cepheus-1-108q-671e-qjob-6b191683844ff531c8b9f8d6"
+ ]
+}

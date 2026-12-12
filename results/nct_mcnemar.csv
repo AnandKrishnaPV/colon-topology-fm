@@ -1,0 +1,13 @@
+fusion,vs,fusion_right_deep_wrong,deep_right_fusion_wrong,p_value
+late:vit_in21k+topo,deep:vit_in21k,34,20,0.0759047294891014
+late:vit_in21k+hand,deep:vit_in21k,34,18,0.03648340000835981
+early:vit_in21k+topo,deep:vit_in21k,44,49,0.6785320136533252
+early:vit_in21k+hand,deep:vit_in21k,54,47,0.5507089135982715
+late:phikon+topo,deep:phikon,0,0,1.0
+late:phikon+hand,deep:phikon,0,0,1.0
+early:phikon+topo,deep:phikon,21,10,0.07075554598122835
+early:phikon+hand,deep:phikon,20,10,0.09873714670538905
+late:phikon2+topo,deep:phikon2,21,10,0.07075554598122835
+late:phikon2+hand,deep:phikon2,15,9,0.30745625495910645
+early:phikon2+topo,deep:phikon2,11,8,0.6476058959960938
+early:phikon2+hand,deep:phikon2,13,8,0.38331031799316406

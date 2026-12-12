@@ -1,0 +1,34 @@
+SIFT done; exact pixel duplicates: 475
+candidate pairs: 210084
+pairs verified: 0
+pairs verified: 20000
+pairs verified: 40000
+pairs verified: 60000
+pairs verified: 80000
+pairs verified: 100000
+pairs verified: 120000
+pairs verified: 140000
+pairs verified: 160000
+pairs verified: 180000
+pairs verified: 200000
+inlier threshold: 100
+{
+ "n_images": 10000,
+ "exact_pixel_duplicates": 475,
+ "candidate_pairs": 210084,
+ "inlier_threshold": 100,
+ "verified_duplicate_pairs": 48340,
+ "n_groups": 1215,
+ "n_groups_per_class": {
+  "0": 591,
+  "1": 624
+ },
+ "singletons": 400,
+ "group_size": {
+  "mean": 8.23045267489712,
+  "median": 3.0,
+  "min": 1,
+  "max": 50
+ },
+ "mixed_label_groups": 0
+}

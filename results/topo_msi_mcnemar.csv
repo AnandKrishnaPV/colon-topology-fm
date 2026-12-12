@@ -1,0 +1,15 @@
+backbone,topoformer_vs,topo_right_other_wrong,other_right_topo_wrong,p_value
+phikon,plain,201,129,8.754324571286202e-05
+phikon,grid_heat,104,103,1.0
+phikon,cell_heat,99,102,0.8878609477142523
+phikon,cell_heat_shuf,96,96,1.0
+phikon,stats_feat,151,130,0.23277206168513848
+phikon,stats_token,142,144,0.9528613199332715
+phikon,cross_fusion,145,127,0.302637119485996
+midnight,plain,112,125,0.43575910980737403
+midnight,grid_heat,75,94,0.16597930888290485
+midnight,cell_heat,60,89,0.02148335077772222
+midnight,cell_heat_shuf,64,97,0.011437303269725647
+midnight,stats_feat,92,158,3.575920472852718e-05
+midnight,stats_token,96,139,0.006029539663039849
+midnight,cross_fusion,108,170,0.00024032046513056544

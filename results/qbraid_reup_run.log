@@ -1,0 +1,5 @@
+1 tile(s) -> 51 circuits x 1000 shots
+submitting 51 circuits in 4 jobs to aws:rigetti:qpu:cepheus-1-108q estimated cost 290.0
+mean |hw - sim| little-endian 0.31466433 big-endian 0.51335764
+tile predictions {'true': [8], 'sim': [8], 'hardware': [8], 'p_true_sim': [0.9926666617393494], 'p_true_hw': [0.9868762493133545]}
+[{'circuit': 'Q', 'corr': 0.6678488076511591, 'mae': 0.3173638582229614}, {'circuit': 'K', 'corr': 0.634899803790343, 'mae': 0.28988659381866455}, {'circuit': 'V', 'corr': 0.7300498470031921, 'mae': 0.3367425799369812}]

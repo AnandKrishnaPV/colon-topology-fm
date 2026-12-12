@@ -1,0 +1,9 @@
+backbone,qvit_vs,qvit_right_other_wrong,other_right_qvit_wrong,p_value
+phikon,matched,134,37,4.144996068697752e-14
+phikon,same,64,63,1.0
+phikon,ctrans,151,47,6.366545227324355e-14
+phikon,linear,27,78,6.489717150833549e-07
+midnight,matched,22,16,0.417692190836533
+midnight,same,20,23,0.7607916425613439
+midnight,ctrans,17,18,1.0
+midnight,linear,21,30,0.2624375357110438

@@ -1,0 +1,12 @@
+{
+ "ARI": 0.9146579351222424,
+ "AMI": 0.9791882179306634,
+ "n_groups_ours": 494,
+ "n_groups_ref": 506,
+ "pairs_ours": 118444,
+ "pairs_ref": 102166,
+ "pair_precision": 0.8519806828543447,
+ "pair_recall": 0.9877258579175068,
+ "ref_groups_split_across_ours": 35,
+ "our_groups_merging_refs": 39
+}

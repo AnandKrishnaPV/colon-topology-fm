@@ -1,0 +1,57 @@
+{
+ "kind": "reup",
+ "prediction": {
+  "true": [
+   8
+  ],
+  "sim": [
+   8
+  ],
+  "hardware": [
+   8
+  ],
+  "p_true_sim": [
+   0.9926666617393494
+  ],
+  "p_true_hw": [
+   0.9868762493133545
+  ]
+ },
+ "device": "aws:rigetti:qpu:cepheus-1-108q",
+ "tiles": [
+  6107
+ ],
+ "circuits": 51,
+ "jobs": 4,
+ "pack": 13,
+ "shots": 1000,
+ "estimate": 290.0,
+ "job_ids": [
+  "aws:rigetti:qpu:cepheus-1-108q-671e-qjob-6b19b46d844ff531c8ba87ca",
+  "aws:rigetti:qpu:cepheus-1-108q-671e-qjob-6b19b46f844ff531c8ba87cd",
+  "aws:rigetti:qpu:cepheus-1-108q-671e-qjob-6b19b474844ff531c8ba87d1",
+  "aws:rigetti:qpu:cepheus-1-108q-671e-qjob-6b19b478844ff531c8ba87d4"
+ ],
+ "agreement": [
+  {
+   "circuit": "Q",
+   "corr": 0.6678488076511591,
+   "mae": 0.3173638582229614
+  },
+  {
+   "circuit": "K",
+   "corr": 0.634899803790343,
+   "mae": 0.28988659381866455
+  },
+  {
+   "circuit": "V",
+   "corr": 0.7300498470031921,
+   "mae": 0.3367425799369812
+  }
+ ],
+ "bit_order": "little",
+ "mae_by_order": {
+  "little": 0.3146643340587616,
+  "big": 0.5133576393127441
+ }
+}

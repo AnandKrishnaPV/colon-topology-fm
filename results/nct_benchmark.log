@@ -1,0 +1,58 @@
+hand:morph {'acc': 0.5805, 'bacc': np.float64(0.5775), 'f1': 0.5652, 'auc': np.float64(0.9081)}
+hand:graph {'acc': 0.3795, 'bacc': np.float64(0.3713), 'f1': 0.362, 'auc': np.float64(0.8168)}
+hand:spectral {'acc': 0.3657, 'bacc': np.float64(0.3369), 'f1': 0.3085, 'auc': np.float64(0.7624)}
+hand:ph {'acc': 0.373, 'bacc': np.float64(0.3502), 'f1': 0.3289, 'auc': np.float64(0.7833)}
+hand:topo {'acc': 0.3862, 'bacc': np.float64(0.3784), 'f1': 0.3664, 'auc': np.float64(0.8199)}
+hand:hand {'acc': 0.6253, 'bacc': np.float64(0.6201), 'f1': 0.6141, 'auc': np.float64(0.9308)}
+hand:colour {'acc': 0.8082, 'bacc': np.float64(0.7327), 'f1': 0.7321, 'auc': np.float64(0.9642)}
+deep:vit_in21k {'acc': 0.94, 'bacc': np.float64(0.9269), 'f1': 0.9236, 'auc': np.float64(0.9969)}
+late:vit_in21k+topo {'acc': 0.9419, 'bacc': np.float64(0.9283), 'f1': 0.926, 'auc': np.float64(0.9929)}
+early:vit_in21k+topo {'acc': 0.9393, 'bacc': np.float64(0.9251), 'f1': 0.9225, 'auc': np.float64(0.997)}
+late:vit_in21k+hand {'acc': 0.9422, 'bacc': np.float64(0.9297), 'f1': 0.9265, 'auc': np.float64(0.9951)}
+early:vit_in21k+hand {'acc': 0.9409, 'bacc': np.float64(0.9269), 'f1': 0.9246, 'auc': np.float64(0.9971)}
+deep:phikon {'acc': 0.9575, 'bacc': np.float64(0.9415), 'f1': 0.9388, 'auc': np.float64(0.9954)}
+late:phikon+topo {'acc': 0.9575, 'bacc': np.float64(0.9415), 'f1': 0.9388, 'auc': np.float64(0.9954)}
+early:phikon+topo {'acc': 0.9591, 'bacc': np.float64(0.9438), 'f1': 0.9407, 'auc': np.float64(0.9958)}
+late:phikon+hand {'acc': 0.9575, 'bacc': np.float64(0.9415), 'f1': 0.9388, 'auc': np.float64(0.9954)}
+early:phikon+hand {'acc': 0.9589, 'bacc': np.float64(0.9435), 'f1': 0.9404, 'auc': np.float64(0.9958)}
+deep:phikon2 {'acc': 0.9538, 'bacc': np.float64(0.9363), 'f1': 0.9317, 'auc': np.float64(0.9944)}
+late:phikon2+topo {'acc': 0.9553, 'bacc': np.float64(0.9368), 'f1': 0.9333, 'auc': np.float64(0.9896)}
+early:phikon2+topo {'acc': 0.9542, 'bacc': np.float64(0.9369), 'f1': 0.9324, 'auc': np.float64(0.9945)}
+late:phikon2+hand {'acc': 0.9546, 'bacc': np.float64(0.9368), 'f1': 0.9325, 'auc': np.float64(0.9923)}
+early:phikon2+hand {'acc': 0.9545, 'bacc': np.float64(0.9372), 'f1': 0.9326, 'auc': np.float64(0.9945)}
+LC 10 0
+LC 10 1
+LC 10 2
+LC 10 3
+LC 10 4
+LC 25 0
+LC 25 1
+LC 25 2
+LC 25 3
+LC 25 4
+LC 50 0
+LC 50 1
+LC 50 2
+LC 50 3
+LC 50 4
+LC 100 0
+LC 100 1
+LC 100 2
+LC 100 3
+LC 100 4
+LC 250 0
+LC 250 1
+LC 250 2
+LC 250 3
+LC 250 4
+LC 500 0
+LC 500 1
+LC 500 2
+LC 500 3
+LC 500 4
+LC 1000 0
+LC 1000 1
+LC 1000 2
+LC 1000 3
+LC 1000 4
+LC None 0

@@ -1,0 +1,20 @@
+{
+ "n_images": 10000,
+ "exact_pixel_duplicates": 475,
+ "candidate_pairs": 210084,
+ "inlier_threshold": 100,
+ "verified_duplicate_pairs": 48340,
+ "n_groups": 1215,
+ "n_groups_per_class": {
+  "0": 591,
+  "1": 624
+ },
+ "singletons": 400,
+ "group_size": {
+  "mean": 8.23045267489712,
+  "median": 3.0,
+  "min": 1,
+  "max": 50
+ },
+ "mixed_label_groups": 0
+}
